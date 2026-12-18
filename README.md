@@ -1,4 +1,4 @@
-# YouTubeSearchApp# YouTube Video Search App
+# YouTube Video Search App
 
 An Android application built in Java that integrates with the YouTube Data API v3 to search and display videos.
 
